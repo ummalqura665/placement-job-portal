@@ -3,6 +3,7 @@
 A full-stack Placement Job Portal built with Laravel, Vue 3, Inertia.js, Tailwind CSS, and MySQL.
 
 ## Technology Stack
+
 - PHP 8.6
 - Laravel 13
 - Vue 3
@@ -12,6 +13,7 @@ A full-stack Placement Job Portal built with Laravel, Vue 3, Inertia.js, Tailwin
 - Vite
 
 ## Requirements
+
 - PHP 8.3 or higher
 - Composer
 - Node.js and npm
@@ -40,11 +42,13 @@ Terminal 2:
 Open http://localhost:8000.
 
 ## Environment Security
+
 - Never commit `.env`.
 - Keep application keys and credentials private.
 - Use `.env.example` as the sanitized configuration template.
 
 ## Project Status
+
 Week 1 - Task 1: Local Project Setup and GitHub Repository Bootstrap.
 
 ## Setup Verification
@@ -57,4 +61,3 @@ The following setup steps have been completed successfully:
 - MySQL database connection configured.
 - Database migrations executed successfully.
 - Frontend production build completed successfully.
-
